@@ -1,0 +1,5 @@
+#!/usr/bin/env ruby
+# frozen_string_literal: true
+
+Dir.chdir(File.expand_path('..', __dir__))
+Dir['test/**/*_test.rb'].sort.each { |file| require File.expand_path(file) }

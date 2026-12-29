@@ -1,0 +1,11 @@
+---
+version: 1
+base_branch: main
+review:
+  required: none
+  local_review_agents:
+    - cli: codex
+      model: gpt-6.3-astra
+      effort: medium
+merge:
+  preference: ask
